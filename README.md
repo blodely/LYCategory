@@ -1,3 +1,5 @@
+
+
 # LYCategory
 
 The categories for iOS app dev.
@@ -97,7 +99,7 @@ Or you can just download and unzip the file, put them in your project.
 
 // Reverse array
 NSArray *things = @[@"log", @"grass", @"coal",];
-[things reversed];
+things = [things reversed];
 
 ~~~
 
